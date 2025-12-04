@@ -1,0 +1,6 @@
+framework module LTGMSSL {
+  umbrella header "LTGMSSL-umbrella.h"
+
+  export *
+  module * { export * }
+}
